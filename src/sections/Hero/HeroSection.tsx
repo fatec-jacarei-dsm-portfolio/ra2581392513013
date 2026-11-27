@@ -1,6 +1,7 @@
+
 import { Box, Button, Container, Grid, Stack, Typography } from "@mui/material";
 import DownloadIcon from "@mui/icons-material/Download";
-import MailOutlineIcon from "@mui/icons-material/MailOutline";
+import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import { useTranslation } from "react-i18next";
 import avatar from "../../assets/avatar.webp";
 import { StarField } from "../../components/ui/StarField";
@@ -10,11 +11,6 @@ import { tokens } from "../../theme/tokens";
 
 export default function HeroSection() {
   const { t, i18n } = useTranslation();
-
-  const mailto =
-    `mailto:${profile.email}` +
-    `?subject=${encodeURIComponent(t("hero.emailSubject"))}` +
-    `&body=${encodeURIComponent(t("hero.emailBody"))}`;
 
   return (
     <Box
@@ -85,7 +81,14 @@ export default function HeroSection() {
               >
                 {t("hero.download")}
               </Button>
-              <Button variant="outlined" href={mailto} startIcon={<MailOutlineIcon />}>
+
+              <Button
+                variant="outlined"
+                href={profile.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                startIcon={<LinkedInIcon />}
+              >
                 {t("hero.contact")}
               </Button>
             </Stack>

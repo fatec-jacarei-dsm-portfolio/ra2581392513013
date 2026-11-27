@@ -1,7 +1,6 @@
 import { Box, Container, IconButton, Stack, Typography } from "@mui/material";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
-import MailOutlineIcon from "@mui/icons-material/MailOutline";
 import { useTranslation } from "react-i18next";
 import { profile } from "../../data/profile";
 import { tokens } from "../../theme/tokens";
@@ -12,7 +11,6 @@ export default function Footer() {
   const links = [
     { href: profile.github, label: "GitHub", icon: <GitHubIcon />, external: true },
     { href: profile.linkedin, label: "LinkedIn", icon: <LinkedInIcon />, external: true },
-    { href: `mailto:${profile.email}`, label: t("footer.email"), icon: <MailOutlineIcon />, external: false },
   ];
 
   return (
