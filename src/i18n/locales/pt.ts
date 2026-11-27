@@ -54,21 +54,25 @@ const pt = {
         summary: "Sistema web desenvolvido para a 1000 Valle Multimarcas com foco no gerenciamento de leads, acompanhamento de vendas e visualização de indicadores por meio de dashboards.",
         role: "Atuei como Product Owner, participando do levantamento e definição de requisitos, organização e priorização do backlog, acompanhamento das entregas e alinhamento entre as necessidades do negócio e a equipe de desenvolvimento.",
       },
-      megasena: {
+       megasena: {
         title: "Megasena",
         summary: "Aplicação full-stack para consulta de resultados da Mega-Sena. Consome API própria em Node.js/Express com banco PostgreSQL.",
+        role: "Desenvolvimento individual de toda a aplicação, incluindo construção do frontend, desenvolvimento da API REST com Node.js e Express, integração com PostgreSQL e implementação das funcionalidades de consulta de resultados.",
       },
       sorteioMegasena: {
         title: "Sorteio Megasena",
         summary: "Aplicação desenvolvida em React e TypeScript para gerar palpites da Mega-Sena. Possui histórico de apostas gerenciado via Context API, rotas com React Router e estilização dinâmica via CSS-in-JS.",
+        role: "Desenvolvimento individual de toda a aplicação, desde a estruturação da interface até a implementação da geração de palpites, gerenciamento do histórico de apostas com Context API, navegação e estilização dos componentes.",
       },
       secretNumber: {
         title: "Jogo do Número Secreto",
         summary: "Jogo de adivinhação desenvolvido durante a formação Oracle Next Education. Lógica de validação e feedback implementada em JavaScript puro.",
+        role: "Desenvolvimento individual do jogo, incluindo criação da interface, implementação da lógica de geração de números aleatórios, validação das tentativas, controle de pontuação e feedback interativo ao usuário.",
       },
       secretFriend: {
         title: "Challenge Amigo Secreto",
         summary: "Sistema para organizar sorteios de Amigo Secreto. Focado na manipulação do DOM e lógica de sorteio aleatório com JS puro.",
+        role: "Desenvolvimento individual de toda a aplicação, incluindo construção da interface, implementação da lógica de cadastro de participantes, manipulação do DOM, validação dos dados e realização dos sorteios aleatórios.",
       },
     },
   },

@@ -60,18 +60,22 @@ const en: Messages = {
       megasena: {
         title: "Megasena",
         summary: "Full-stack application to check Mega-Sena lottery results. Consumes a custom Node.js/Express API with PostgreSQL database.",
+         role: "Sole developer of the entire application, including frontend development, REST API implementation with Node.js and Express, PostgreSQL integration, and result lookup features.",
       },
       sorteioMegasena: {
         title: "Sorteio Megasena",
         summary: "Application developed in React and TypeScript to generate Mega-Sena betting suggestions. Features bet history managed via Context API, React Router navigation, and dynamic styling via CSS-in-JS.",
+         role: "Sole developer of the entire application, from interface design to the implementation of number generation, betting history management with Context API, navigation, and component styling.",
       },
       secretNumber: {
         title: "Secret Number Game",
         summary: "Guessing game developed during the Oracle Next Education program. Logic validation and feedback implemented in pure JavaScript.",
+         role: "Sole developer of the game, including interface creation, random number generation, attempt validation, and interactive feedback for the user.",
       },
       secretFriend: {
         title: "Secret Santa Challenge",
         summary: "System to organize Secret Santa draws. Focused on DOM manipulation and random selection logic using pure JS.",
+         role: "Sole developer of the entire application, including interface development, participant registration logic, DOM manipulation, data validation, and random drawing functionality.",
       },
     },
   },
